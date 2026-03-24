@@ -13,3 +13,8 @@ Check my [repo](https://github.com/cbuijs) for more DNS and domain-list sources,
 * [Suspicious-Domains](https://github.com/cbuijs/suspicious-domains)
 * [Newly-Registered-Domains](https://github.com/cbuijs/nrd)
 
+Ones that I have on my to-do list:
+* [v2fly](https://github.com/v2fly/domain-list-community)
+* [ITRoasters](https://github.com/ITRoasters/Web-Filter-Categories)
+
+
