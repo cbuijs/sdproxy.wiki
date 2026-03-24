@@ -1,1 +1,0 @@
-* `list_url/list_urls` accept (local) files and not only URLs.
