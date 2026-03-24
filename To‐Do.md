@@ -3,5 +3,6 @@
   * Check [golearn](github.com/sjwhitworth/golearn).
   * Use a reputable [ONNX source](https://github.com/onnx/models), pretrained sets. Which one?
     * Train our self (python / scikit-learn) on several well-known/reputable list sources and make it available in ONNX format?
+    * Use [fasttext](github.com/pgavlin/text/fasttext) model for determination and probability of categories?
 
 * `list_url/list_urls` accept (local) files and not only URLs.
