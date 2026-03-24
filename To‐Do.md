@@ -2,6 +2,6 @@
   * Train on base-lists used from UT1 for example, or on loading them in sdproxy.
   * Check [golearn](github.com/sjwhitworth/golearn).
   * Use a reputable ONNX source, pretrained sets. Which one?
-    * Train our self (python) on several well-known/reputable list sources and make it available in ONNX format?
+    * Train our self (python / scikit-learn) on several well-known/reputable list sources and make it available in ONNX format?
 
 * `list_url/list_urls` accept (local) files and not only URLs.
